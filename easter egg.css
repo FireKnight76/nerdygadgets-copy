@@ -1,0 +1,45 @@
+
+#shadowBox {
+    background-color: rgb(0, 0, 0);
+    /* Fallback color */
+    background-color: rgba(0, 0, 0, 0.2);
+    /* Black w/opacity/see-through */
+    border: 3px solid;
+}
+
+.rainbow {
+    text-align: center;
+    text-decoration: underline;
+    font-size: 32px;
+    font-family: monospace;
+    letter-spacing: 5px;
+}
+
+.rainbow_box_animated {
+    width: 400px;
+    height: 550px;
+    margin: 20px;
+    padding: 10px;
+    -webkit-background-clip: content-box;
+    background-clip: content-box;
+    border-radius: 10px;
+    background: linear-gradient(to right, #4B0082 , #0000FF, #00FF00, #FFFF00, #FF7F00, #FF0000);
+    color: transparent;
+    background-size: 300% 300%;
+    animation-fill-mode: forwards;
+    animation: rgb_box 6s ease-in-out infinite;
+    box-sizing: border-box;
+}
+
+@keyframes rgb_box {
+    0% {
+        background-position: 0 50%;
+    }
+    50%{
+        background-position: 100% 50%;
+    }
+    100%{
+        background-position: 0 50%;
+    }
+
+}

@@ -1,0 +1,271 @@
+body {
+    background-color: #23232f;
+}
+
+label {
+    color: white;
+}
+
+.section-logo {
+    width: auto;
+    height: 350px;
+    margin-bottom: 25px;
+    background-color: #23232f;
+}
+
+.img-logo {
+    width: 800px;
+    height: 260px;
+    margin-top: 25px;
+    border-radius: 10px;
+}
+
+.product, .product-index {
+    width: 80%;
+    margin-top: 20px;
+    padding: 20px 10px;
+    border-radius: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: flex-start;
+    background-color: #cfcfdc;
+}
+
+/* voorgestelde prodcuten */
+.product-index {
+    width: 95%;
+    justify-content: center;
+}
+
+.product-layout-index {
+    text-align: center;
+    width: 100%;
+    margin: 10px;
+}
+
+
+.product-info {
+    width: 400px;
+    height: 450px;
+    margin: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #23232f;
+    /*background: white;*/
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.4), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    box-sizing: border-box;
+}
+
+.img-producten {
+    max-width: 100%;
+    max-height: 100%;
+    width: 300px;
+    height: 250px;
+    object-fit: contain;
+    margin-top: 20px;
+    padding: 5px 5px;
+    background: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.img-producten:hover{
+    border-style: solid;
+    border-color: white;
+    box-shadow: 0 5px 10px -5px #cfcfdc;
+}
+
+a, .h4-logo, .product-name, .price, .p-producten, .product-filter-text {
+    color: white;
+}
+
+.product-name{
+    margin-top: 30px;
+}
+
+.price{
+    margin: 0;
+}
+
+.price, .product-name {
+    padding-left: 40px;
+    font-size: 150%;
+    text-align: left;
+}
+
+.h4-logo {
+    margin-top: -20px;
+    margin-bottom: 50px;
+    background-color: #23232f;
+}
+
+.product-button {
+    position: relative;
+    /*top: 5px;*/
+    /*right: 50px;*/
+    float: right;
+    display: block;
+    text-align: center;
+    background-color: #cfcfdc;
+    color: black;
+    padding: 5px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-top: 1px;
+    margin-left: 5px;
+    height: 40px;
+    object-fit: contain;
+    width: 40px;
+    cursor: pointer;
+}
+
+
+.product-button:hover {
+    transition: all 0.5s ease;
+    background-color: #3d3d54;
+}
+
+.dropdown {
+    color: white;
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.dropdown select {
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    cursor: pointer;
+}
+
+.font {
+    font-size: 20px;
+    color: white;
+}
+
+/* over ons */
+.section-info {
+    width: 95%;
+    margin-top: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    background-color: #cfcfdc;
+}
+
+.h2-info {
+    text-align: left;
+    width: 90%;
+    color: black;
+    padding-top: 40px;
+    margin-bottom: 10px;
+}
+
+.h5-info {
+    text-align: left;
+    color: black;
+    margin-top: 10px;
+    padding-bottom: 40px;
+    width: 90%;
+}
+
+.img-info {
+    width: 500px;
+    height: 250px;
+    margin-top: 30px;
+    border-radius: 10px;
+}
+
+/* reviews */
+.section-reviews {
+    width: 95%;
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    background-color: #cfcfdc;
+}
+
+.h2-reviews {
+    text-align: center;
+    width: 100%;
+    color: black;
+    margin-bottom: 20px;
+}
+
+.div-reviews {
+    display: inline-block;
+    margin: 20px;
+    width: 350px;
+    height: 100px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.4), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    border-radius: 10px;
+    padding: 10px;
+    background-color: #23232f;
+}
+
+.p-reviews {
+    color: white;
+}
+
+/* winkelervaring */
+.section-ervaring {
+    width: 95%;
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    background-color: #cfcfdc;
+}
+
+.h2-ervaring {
+    text-align: center;
+    width: 100%;
+    color: black;
+    margin-bottom: 20px;
+}
+
+.div-ervaring {
+    display: inline-block;
+    margin: 20px;
+    width: 350px;
+    height: 250px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.4), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    border-radius: 10px;
+    padding: 10px;
+    background-color: #23232f;
+}
+
+.img-ervaring {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+}
+
+.h3-ervaring, .p-ervaring {
+    color: white;
+}
+
+.confetti {
+    position: fixed;
+    top: 0px;
+    width:100%;
+    height: auto;
+    z-index: 99999;
+    }
+
+    
+    .ontzichtbareknop2{
+        color: transparent; 
+        background: transparent; 
+        border: none
+    }

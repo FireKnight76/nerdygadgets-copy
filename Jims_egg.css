@@ -1,0 +1,406 @@
+body {
+    background-color: white;
+    padding: 0;
+    margin: 0;
+}
+
+label {
+    color: white;
+}
+
+.section-logo {
+    width: auto;
+    height: 350px;
+    margin-bottom: 25px;
+    background: white;
+}
+
+.img-logo {
+    filter: invert(1);
+    width: 800px;
+    height: 260px;
+    margin-top: 25px;
+    border-radius: 10px;
+}
+
+.product, .product-index {
+    color: white;
+    width: 80%;
+    margin-top: 20px;
+    padding: 20px 10px;
+    border-radius: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: flex-start;
+    background: #303041;
+}
+
+/* voorgestelde prodcuten */
+.product-index {
+    width: 95%;
+    justify-content: center;
+}
+
+.product-layout-index {
+    color: white;
+    text-align: center;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.product-info {
+    width: 400px;
+    height: 550px;
+    margin: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: white;
+    /*background: white;*/
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.4), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    box-sizing: border-box;
+}
+
+.img-producten {
+    width: 300px;
+    height: 250px;
+    object-fit: contain;
+    padding: 20px;
+}
+
+a, .h4-logo, .product-name, .price, .p-producten, .p-reviews, .p-ervaring, .h3-ervaring, .product-filter-text, .footer {
+    color: black;
+}
+
+.h4-logo {
+    margin-top: -20px;
+    margin-bottom: 50px;
+    background: white;
+}
+
+.price, .product-name {
+    font-size: 150%;
+}
+
+.product-button {
+    display: block;
+    text-align: center;
+    background: #303041;
+    color: white;
+    padding: 5px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-top: 1px;
+}
+
+.product-button:hover {
+    transition: all 0.5s ease;
+    background: #575779;
+}
+
+.dropdown {
+    color: white;
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.dropdown select {
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    cursor: pointer;
+}
+
+.font {
+    font-size: 20px;
+    color: white;
+}
+
+/* over ons */
+.section-info {
+    width: 95%;
+    margin-top: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    background-color: #303041;
+}
+
+.h2-info {
+    text-align: left;
+    width: 90%;
+    color: white;
+    padding-top: 40px;
+    margin-bottom: 10px;
+}
+
+.h5-info {
+    text-align: left;
+    color: white;
+    margin-top: 10px;
+    padding-bottom: 40px;
+    width: 90%;
+}
+
+.img-info {
+    width: 500px;
+    height: 250px;
+    margin-top: 30px;
+    border-radius: 10px;
+}
+
+/* reviews */
+.section-reviews {
+    width: 95%;
+    margin-top: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    background: #303041;
+}
+
+.h2-reviews, .h2-ervaring {
+    text-align: center;
+    width: 100%;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.div-reviews {
+    display: inline-block;
+    margin: 20px;
+    width: 350px;
+    height: 100px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.4), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    border-radius: 10px;
+    padding: 10px;
+    background: #cfcfdc;
+}
+
+/* winkelervaring */
+.section-ervaring {
+    width: 95%;
+    margin-top: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    background: #303041;
+}
+
+.div-ervaring {
+    display: inline-block;
+    margin: 20px;
+    width: 350px;
+    height: 250px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.4), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    border-radius: 10px;
+    padding: 10px;
+    background-color: #cfcfdc;
+}
+
+.img-ervaring {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+}
+
+.footer {
+    text-align: center;
+    /*padding: 0;*/
+    margin: 50px 0;
+}
+
+.welcome-container {
+    position: relative;
+    display: inline-block;
+}
+
+.logout-link {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #fff;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    color: #fff;
+}
+
+.welcome-container:hover .logout-link {
+    display: block;
+    color: #fff;
+}
+
+.background {
+    background: white;
+    padding-top: -15px;
+    padding-bottom: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.nav_bar_background {
+    margin: 20px;
+    padding: 20px;
+    background: #303041;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.elements {
+    display: flex;
+    position: relative;
+    color: black;
+    width: 100%;
+    transition: all 0.5s ease;
+    border-radius: 10px;
+    margin-left: 1px;
+    margin-right: 1px;
+    text-align: center;
+    height: 45px;
+    background: #303041;
+    font-size: 15px;
+    line-height: 45px;
+}
+
+.elements form {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.elements form label {
+    flex: 1; /* Laat de label de resterende ruimte innemen */
+    display: flex; /* Gebruik flexbox voor label en input */
+}
+
+.elements form:nth-child(2){
+    margin-left: 10%;
+}
+
+.elements div:nth-child(3) {
+    margin-left: 20%;
+}
+
+.big-button {
+    color: #303041;
+    width: 100%;
+    box-shadow: 0 5px 10px -5px black;
+    cursor: pointer;
+    background: #cfcfdc;
+    transition: all 0.5s ease;
+    border-radius: 10px;
+    margin-left: 1px;
+    margin-right: 1px;
+    font-size: 125%;
+}
+
+.big-button:hover{
+    transition: all 0.5s ease;
+    background: #bcbcd0;
+}
+
+.searchbar{
+    height: 45px;
+    width: 100%;
+    background: #cfcfdc;
+    border-radius: 20px;
+    box-shadow: 0 5px 10px -5px black;
+    padding: 10px 20px;
+    ::placeholder{
+        color: #303041;
+        font-size: 125%;
+    }
+}
+
+.searchbar input{
+    padding: 5px 5px;
+    flex: 1;
+    height: 45px;
+    outline: none;
+    background: transparent;
+    border-radius: 20px;
+    border-style: none;
+    color: #303041;
+}
+
+.searchbar:focus, .searchbar:hover{
+    background: #bcbcd0;
+    transition: 1s ease;
+}
+
+.icon img{
+    filter: invert(1);
+}
+
+.icon, .searchbar button{
+    height: 44px;
+    width: 44px;
+    object-fit: contain;
+    color: #303041;
+    box-shadow: 0 5px 10px -5px black;
+    background: rgba(0, 0, 0, 0.82);
+    cursor: pointer;
+    transition: all 0.5s ease;
+    border-radius: 10px;
+}
+
+.searchbar button{
+    background: transparent;
+    box-shadow: none;
+    border-style: none;
+}
+
+.searchbar button span{
+    font-size: 45px;
+}
+
+.icon:hover {
+    transition: all 0.5s ease;
+    background: #bcbcd0;
+}
+
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0,
+    'wght' 500,
+    'GRAD' 200,
+    'opsz' 48;
+}
+
+@media screen and (max-width: 768px) {
+    .nav_bar {
+        font-size: 8px;
+    }
+
+    .nav_bar a {
+        width: 150px;
+    }
+}
+
+/* mobile */
+@media screen and (max-width: 480px) {
+    .nav_bar {
+        display: block;
+        height: 200px;
+        font-size: 15px;
+    }
+
+    .nav_bar a {
+        display: block;
+        width: 100%;
+        padding: 10px 0;
+    }
+}
+
+.hover-button {
+    border: 1px solid black;
+}
